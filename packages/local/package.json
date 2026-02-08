@@ -1,10 +1,10 @@
 {
-  "name": "@firefly-iii-mcp/local",
+  "name": "@iflow-mcp/etnperlong-firefly-iii-mcp",
   "version": "1.4.0",
   "description": "Run Firefly III MCP server locally",
   "type": "module",
   "bin": {
-    "firefly-iii-mcp": "dist/app.js"
+    "iflow-mcp-etnperlong-firefly-iii-mcp": "dist/app.js"
   },
   "private": false,
   "files": [
